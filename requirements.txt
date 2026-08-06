@@ -1,0 +1,16 @@
+opencv-python==4.8.1.78
+ultralytics==8.0.196
+cvzone==1.6.1
+numpy==1.24.3
+pandas==2.0.3
+langchain-core==0.1.52
+langchain-google-genai==1.0.1
+rpi-lgpio
+adafruit-circuitpython-pca9685
+adafruit-circuitpython-motor
+adafruit-blinka
+RPi.GPIO
+RPLCD
+smbus2
+
+
