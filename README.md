@@ -4,15 +4,29 @@ An end-to-end automated Smart Parking System powered by **Raspberry Pi 5**, comb
 
 ---
 
-## 📹 Video Demo & Detection Preview
+## 📺 System Demonstration Video
 
-### 🚘 Real-Time Vehicle & License Plate Detection
-![Car and Bike Detection](Car_Bike.jpg)
-*Figure 1: Real-time visual detection of cars and bikes with bounding boxes and license plate identification.*
-
-### 📺 System Demonstration Video
 [![Smart Parking System Demo](https://img.youtube.com/vi/V20ldZk0ZG8/maxresdefault.jpg)](https://www.youtube.com/watch?v=V20ldZk0ZG8)
-▶️ **[Watch Full Demonstration Video on YouTube](https://www.youtube.com/watch?v=V20ldZk0ZG8)**
+▶️ **[Click here to watch full demonstration video on YouTube](https://www.youtube.com/watch?v=V20ldZk0ZG8)**
+
+---
+
+## 📸 Detection Results & Visual Previews
+
+| Vehicle Type Detection (YOLOv11) | License Plate Detection (ANPR) |
+| :---: | :---: |
+| ![Car and Bike Detection](Car_Bike.jpg) | ![License Plate Detection](license_plate_detection.jpg) |
+| *Figure 1: Real-time detection of cars and bikes with bounding boxes* | *Figure 2: Automatic license plate detection and localization* |
+
+---
+
+## 📊 Custom Dataset & AI Model Training
+
+The custom dataset used to train the vehicle detection model (Cars & Bikes) was **created and annotated by Viswanath Adarsh**:
+
+- 🌐 **Custom Roboflow Dataset:** [Cars and Bikes Detection Dataset on Roboflow Universe](https://universe.roboflow.com/adarsh-fo0dg/cars-and-bikes-qbpo0/browse?queryText=&pageSize=50&startingIndex=0&browseQuery=true)
+- 🏷️ **Dataset Creator:** Viswanath Adarsh
+- 🎯 **Application:** Trained custom YOLOv11 model for high-accuracy vehicle classification (Cars vs. Bikes).
 
 ---
 
@@ -41,7 +55,8 @@ An end-to-end automated Smart Parking System powered by **Raspberry Pi 5**, comb
 | `Car_Bike_detection/best.pt` | YOLOv11 model for vehicle classification |
 | `COMPLETE_WIRING_GUIDE.md` | Full hardware wiring diagrams and GPIO pinouts |
 | `COMPLETE_SYSTEM_README.md` | Hardware and execution user guide |
-| `Car_Bike.jpg` | Detection sample output image |
+| `Car_Bike.jpg` | Car & Bike detection sample output image |
+| `license_plate_detection.jpg` | License plate detection sample output image |
 
 ---
 
